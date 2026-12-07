@@ -15,6 +15,12 @@
 - 🗑️ **Remove old config files** — Purge leftover configs from uninstalled packages
 - 🐧 **Remove old kernels** — Keep only the kernels you need
 - 🪣 **Empty every trash** — Wipe all trash directories system-wide
+- 🌐 **Wipe browser profiles** — Deletes browser profiles for Chrome, Firefox, and Chromium, including bookmarks, saved passwords, extensions, and history
+- 📦 **Remove Node.js artifacts** — Deletes all `node_modules` folders and all `package-lock.json` files under your home directory
+- ⚡ **Purge cache & temp directories** — Deletes the entire `~/.cache` folder, Trash, `/tmp`, and `/var/tmp`
+- 🔒 **Reset APT lists & locks** — Deletes APT package lists and APT/dpkg lock files *(Note: Removing locks while `apt` or `dpkg` is running can corrupt your package database)*
+- 💻 **Clear shell history** — Deletes `~/.bash_history`
+- 🐍 **Clean Python bytecode** — Removes `__pycache__` folders system-wide
 
 > ⚠️ **This is the Root Version** — Run from the root terminal.
 
