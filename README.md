@@ -43,14 +43,14 @@ chmod +x *
 Preview what will be cleaned without making any changes:
 
 ```bash
-./clean_system.sh --dry-run
+./clean-linux-system.sh --dry-run
 ```
 
 ### 🧹 Real Cleanup
 Run the full cleanup:
 
 ```bash
-./clean_system.sh
+./clean-linux-system.sh
 ```
 
 ---
@@ -80,3 +80,4 @@ Always run `--dry-run` first to review what will be removed before performing th
 ## 📄 License
 
 This project is open source. Contributions and feedback are welcome!
+"spy schools / fariz azhari"
